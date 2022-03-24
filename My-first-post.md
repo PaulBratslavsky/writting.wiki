@@ -1,1 +1,1 @@
-Welcome to the writting wiki!
+Goal to write one article per month
